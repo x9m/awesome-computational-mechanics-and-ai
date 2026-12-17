@@ -1,6 +1,6 @@
 # Awesome Computational Mechanics and AI
 
-**578 entries for computational mechanics, from finite elements and soft tissue to AI-coupled CFD, LLM agents, solvers and validation**, with licenses, commercial-software requirements and known usage restrictions noted.
+**579 entries for computational mechanics, from finite elements and soft tissue to AI-coupled CFD, LLM agents, solvers and validation**, with licenses, commercial-software requirements and known usage restrictions noted.
 
 <p align="center">
 <img src="assets/banner.png" width="420" alt="A soft cube with circular cuts at 0, 25 and 50 mm of stretch, colored by displacement">
@@ -24,7 +24,7 @@
 
 ## Contents
 
-1. [Finite and boundary element methods](topics/finite-and-boundary-element-methods.md) (76)
+1. [Finite and boundary element methods](topics/finite-and-boundary-element-methods.md) (77)
 2. [Finite volume methods](topics/finite-volume-methods.md) (9)
 3. [Virtual element method](topics/virtual-element-method.md) (30)
 4. [Contact mechanics](topics/contact-mechanics.md) (9)
@@ -49,8 +49,8 @@
 <details>
 <summary>All 100 sub-topics</summary>
 
-1. [Finite and boundary element methods](topics/finite-and-boundary-element-methods.md) (76)<br>
-   1.1 [General-purpose frameworks](topics/finite-and-boundary-element-methods.md#general-purpose-frameworks) (20)<br>
+1. [Finite and boundary element methods](topics/finite-and-boundary-element-methods.md) (77)<br>
+   1.1 [General-purpose frameworks](topics/finite-and-boundary-element-methods.md#general-purpose-frameworks) (21)<br>
    1.2 [Structural and solid mechanics solvers](topics/finite-and-boundary-element-methods.md#structural-and-solid-mechanics-solvers) (16)<br>
    1.3 [Differentiable and GPU finite elements](topics/finite-and-boundary-element-methods.md#differentiable-and-gpu-finite-elements) (6)<br>
    1.4 [Phase-field fracture](topics/finite-and-boundary-element-methods.md#phase-field-fracture) (6)<br>

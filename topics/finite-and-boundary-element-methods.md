@@ -2,7 +2,7 @@
 
 [← Back to the main list](../README.md#contents)
 
-- [1.1 General-purpose frameworks](#general-purpose-frameworks) (20)
+- [1.1 General-purpose frameworks](#general-purpose-frameworks) (21)
 - [1.2 Structural and solid mechanics solvers](#structural-and-solid-mechanics-solvers) (16)
 - [1.3 Differentiable and GPU finite elements](#differentiable-and-gpu-finite-elements) (6)
 - [1.4 Phase-field fracture](#phase-field-fracture) (6)
@@ -24,6 +24,7 @@
 | [firedrakeproject/<br>firedrake](https://github.com/firedrakeproject/firedrake)<br><sub>Python</sub><br><sub>LGPL-3.0-or-later</sub> | Automated system for solving PDEs with the finite element method. |  |
 | [FreeFem/<br>FreeFem-sources](https://github.com/FreeFem/FreeFem-sources)<br><sub>C++</sub><br><sub>LGPL-3.0</sub> | Finite element solver for nonlinear multiphysics PDEs in 2D and 3D. |  |
 | [gridap/<br>Gridap.jl](https://github.com/gridap/Gridap.jl)<br><sub>Julia</sub><br><sub>MIT</sub> | Tools for grid-based approximation of linear and nonlinear PDEs. |  |
+| [haoming-luo/<br>agentfem](https://github.com/haoming-luo/agentfem)<br><sub>Python</sub><br><sub>Apache-2.0</sub> | Python framework built on DOLFINx and PETSc for defining, checking and running finite element projects from scripts or AI agents. | Optional meshing uses separately GPL-licensed Gmsh. |
 | [idaholab/<br>moose](https://github.com/idaholab/moose)<br><sub>C++</sub><br><sub>LGPL-2.1</sub> | Finite element and finite volume framework for multiphysics simulation. |  |
 | [kinnala/<br>scikit-fem](https://github.com/kinnala/scikit-fem)<br><sub>Python</sub><br><sub>BSD-3-Clause</sub> | Lightweight library for finite element assembly. |  |
 | [Kratos<br>Multiphysics/<br>Kratos](https://github.com/KratosMultiphysics/Kratos)<br><sub>C++</sub><br><sub>BSD-4-Clause (core), with restricted Triangle code</sub> | Framework for parallel multidisciplinary simulation software. | Each application has its own license; bundled Triangle restricts commercial distribution. |
